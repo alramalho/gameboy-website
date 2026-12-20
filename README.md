@@ -6,7 +6,7 @@
 
 <p align="center">
   The Game Boy Advance SP shell powering <a href="https://alexramalho.dev">alexramalho.dev</a>.<br />
-  Runs the game from <a href="https://github.com/alramalho/pokemon-website">pokemon-website</a>.
+  Runs the game engine from <a href="https://github.com/alramalho/pokemon-website">pokemon-website</a> (<a href="https://pokemon.alexramalho.dev">pokemon.alexramalho.dev</a>).
 </p>
 
 <table align="center">
