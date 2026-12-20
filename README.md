@@ -31,4 +31,4 @@ CSS Game Boy SP built with help from AI models standing on the shoulders of the 
 
 ## License
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+proudly [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
