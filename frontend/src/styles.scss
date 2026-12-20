@@ -496,15 +496,21 @@ a {
   position: absolute;
   top: 0;
   left: 0;
-  z-index: 2;
+  z-index: 10;
   color: #0b0a1c;
-  overflow: auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
   pointer-events: auto;
   text-align: left;
   box-sizing: border-box;
-  padding: 0 3cqw 3cqw;
+  padding: 0 3cqw 4cqw;
 
   .title {
+    position: sticky;
+    top: 0;
+    background: rgba(230, 230, 230, 0.96);
     margin: 0 -3cqw;
     padding: 1.5cqw 3cqw;
     font-size: 4cqw;
@@ -523,9 +529,20 @@ a {
   }
 
   .konami {
-    margin-top: 4cqw;
-    font-size: 2cqw;
+    margin-top: 0.8cqw;
   }
+
+  .konami-code {
+    margin-top: 1.2cqw;
+    font-size: 2.8cqw;
+    font-weight: bold;
+    letter-spacing: 0.25cqw;
+  }
+}
+
+body:not(.portfolio-mode) .help-menu,
+body:not(.portfolio-mode) .help-menu * {
+  touch-action: pan-y;
 }
 
 // The keys that play it, beside the Game Boy on a computer: keycaps like the console's buttons,
